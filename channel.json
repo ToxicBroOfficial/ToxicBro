@@ -1,11 +1,11 @@
 {
   "stats": {
     "subscriberCount": "20900",
-    "videoCount": "81",
-    "viewCount": "1933383"
+    "videoCount": "80",
+    "viewCount": "1934205"
   },
-  "updatedAt": "2026-12-04T10:33:21.960Z",
+  "updatedAt": "2026-12-05T02:48:24.535Z",
   "cached": false,
-  "syncedAt": "2026-12-04T10:33:21.960Z",
+  "syncedAt": "2026-12-05T02:48:24.535Z",
   "source": "youtube-sync"
 }
